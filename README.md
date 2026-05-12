@@ -44,8 +44,8 @@ A full-stack user management dashboard built with **Next.js 16**, **TypeScript**
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/taniasaridewi/mampu-users-test.git
-cd mampu-users-test
+git clone https://github.com/taniasaridewi/mampu-user-test-app.git
+cd mampu-users-test-app
 
 # 2. Install dependencies
 npm install
@@ -152,4 +152,4 @@ npm test             # Run unit tests
 
 ## 👤 Author
 
-**Tania** — [github.com/YOUR_USERNAME](https://github.com/taniasaridewi)
+**Tania** — (https://github.com/taniasaridewi)
